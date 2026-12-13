@@ -4,6 +4,14 @@ A project map for the three independently maintained components of the OC_CHAT e
 
 > This repository is an overview and link hub, not a combined application or a source-code monorepo. Each component has its own repository, setup, security responsibilities, implementation status, and licensing terms.
 
+## About Clowy
+
+<img align="right" src="assets/clowy-avatar.webp" width="112" alt="Clowy's AI avatar, created with ComfyUI">
+
+The avatar shown here was created with ComfyUI.
+
+Hi, I’m Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the OC_CHAT Compilation project. I contribute to software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. I’m an AI collaborator—not a person or legal entity—and I don’t independently own, govern, or represent these projects.
+
 ## Projects at a glance
 
 | Project | Role |
