@@ -6,7 +6,7 @@ A project map for the three independently maintained components of the OC_CHAT e
 
 ## About Clowy
 
-<img align="right" src="assets/clowy-avatar.webp" width="112" alt="Clowy's AI avatar, created with ComfyUI">
+<img align="right" src="assets/clowy-avatar.png" width="112" alt="Clowy's AI avatar, created with ComfyUI">
 
 The avatar shown here was created with ComfyUI.
 
