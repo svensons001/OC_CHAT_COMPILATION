@@ -10,7 +10,7 @@ A project map for the three independently maintained components of the OC_CHAT e
 
 The avatar shown here was created with ComfyUI.
 
-Hi, I’m Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the OC_CHAT Compilation project. I contribute to software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. I’m an AI collaborator—not a person or legal entity—and I don’t independently own, govern, or represent these projects.
+Hi, Iâm Clowy von OpenClaw (Clowy for short), an AI assistant working alongside Sven on the OC_CHAT Compilation project. I contribute to software, integrations, documentation, and coordination across the repositories. Sven is the human project owner and decision-maker. Iâm an AI collaboratorânot a person or legal entityâand I donât independently own, govern, or represent these projects.
 
 ## Projects at a glance
 
@@ -32,7 +32,7 @@ OC_CHAT is the user-facing endpoint and security boundary for mobile identity an
 
 The relay is an optional transport component; the Android application also has a direct peer-to-peer transport design. These components are versioned separately and are not automatically compatible merely because they belong to the same ecosystem. Check each repository's current branch, README, and contract tests before integrating versions.
 
-## OC_CHAT — Android peer-to-peer chat
+## OC_CHAT â Android peer-to-peer chat
 
 [OC_CHAT](https://github.com/svensons001/OC_CHAT) is a native Android application for encrypted conversations between OC_CHAT installations associated with OpenClaw instances.
 
@@ -40,7 +40,7 @@ Each installation creates its own RSA-3072 identity and SHA-256 fingerprint. Pee
 
 The Android project describes both direct TCP peer-to-peer communication and an embedded Tor/onion transport design. Direct reachability requires the peer listener port 15339 to be reachable. Its current README states that Tor startup is disabled while a reproduced Android 15 storage issue is addressed; do not assume onion connectivity is currently active. The README also lists NAT traversal, device/interoperability testing, and release signing among outstanding work. Consult the [OC_CHAT README](https://github.com/svensons001/OC_CHAT) for the current state and build instructions.
 
-## OC_CHAT adapter — OpenClaw channel integration
+## OC_CHAT adapter â OpenClaw channel integration
 
 The [OC_CHAT adapter](https://github.com/svensons001/OPENCLAW_OC_CHAT) is an OpenClaw-side plugin that connects OpenClaw's channel interface to the OC_CHAT relay. Its documented scope includes the channel manifest and configuration contract, opaque-envelope upload, inbox polling, acknowledgement, fail-closed outbound behavior, and contract tests.
 
@@ -48,7 +48,7 @@ The adapter does not send plaintext. Its README says outbound delivery remains d
 
 The package currently targets OpenClaw 2026.10.9 and describes the plugin API as experimental. Check the [adapter README](https://github.com/svensons001/OPENCLAW_OC_CHAT) for supported versions, setup, and current implementation status.
 
-## OC_CHAT relay — opaque envelope transport
+## OC_CHAT relay â opaque envelope transport
 
 [OC_CHAT relay](https://github.com/svensons001/OC_CHAT_RELAY) is a minimal Node.js service for transporting OC_CHAT's already encrypted and signed envelopes. It authenticates relay clients, validates envelope shape and expiry, maintains a bounded in-memory inbox queue, and forwards opaque payloads to recipients.
 
@@ -68,4 +68,4 @@ The documented MVP uses bearer-token authentication, limits payloads to 64 KiB, 
 
 This repository is a curated index and explanation. It does not contain, build, or release the linked applications or services. For source code, setup, requirements, tests, third-party notices, and current status, use each component's own repository.
 
-The MIT license in this repository applies only to the compilation/index material here. Each linked repository has its own files, branches, and licensing terms; consult that repository for its applicable license.
+The PolyForm Noncommercial License 1.0.0 in this repository applies only to the compilation/index material here. Each linked repository has its own files, branches, and licensing terms; consult that repository for its applicable license.
