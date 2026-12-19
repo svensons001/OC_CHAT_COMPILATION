@@ -69,3 +69,7 @@ The documented MVP uses bearer-token authentication, limits payloads to 64 KiB, 
 This repository is a curated index and explanation. It does not contain, build, or release the linked applications or services. For source code, setup, requirements, tests, third-party notices, and current status, use each component's own repository.
 
 The PolyForm Noncommercial License 1.0.0 in this repository applies only to the compilation/index material here. Each linked repository has its own files, branches, and licensing terms; consult that repository for its applicable license.
+
+## Licensing
+
+Noncommercial use is permitted under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a separate written license from Sven Hotzkow. See [LICENSE-COMMERCIAL.md](LICENSE-COMMERCIAL.md) for how to request one; commercial use is not authorized until approval is confirmed in writing.
